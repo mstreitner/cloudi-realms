@@ -2,10 +2,7 @@ pluginManagement {
     repositories {
         mavenCentral()
         gradlePluginPortal()
-        mavenLocal()
-    }
-    plugins {
-        id "${quarkusPluginId}" version "${quarkusPluginVersion}"
     }
 }
-rootProject.name='cloudi-realms'
+rootProject.name = "cloudi-realms"
+include("cloudi-realms-server")
